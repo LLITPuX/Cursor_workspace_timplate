@@ -172,3 +172,4 @@ C:\Cursor workspace\ (Цей репозиторій)
 
 MIT License
 
+
